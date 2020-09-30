@@ -1,3 +1,5 @@
+# Issue Comment
+
 Represents a comment. The available operations regarding a comment are it's information modification and deletion.
 
 ---
