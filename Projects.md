@@ -4,9 +4,9 @@ Represents the list of all projects on the platform. No further operations are a
 
 **Related:**
 
-List of projects for a indiviaul user: [User Projects](User-Projects)
+List of projects for an individual user: [User Projects](User-Projects)
 
-Individual Project: [Project](Project)
+Individual project: [Project](Project)
 
 ## Get list of Projects
 - **Request:**
