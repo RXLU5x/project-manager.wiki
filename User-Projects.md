@@ -1,10 +1,10 @@
-[home](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/Web-API-Documentation/)
+# User Projects
 
-/{user_id}\projects represents the project list of an individual User. Operations regarding the projects of the user as an whole are done from this base path.
+Represents the project list of an individual User. Operations regarding the projects of the user as an whole as well as, addition are allowed.
 
 Related:
 
-List the User's projects: [/{user_id}/projects](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\{user_id}\projects)
+Individual user project: [User Project](User-Project)
 
 ## Get list of User Projects
 - **Request:**
