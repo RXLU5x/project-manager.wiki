@@ -1,10 +1,10 @@
 Represents the issues list of an individual project. Operations regarding the issues as an whole and creation are allowed.
 
-Related:
+**Related:**
 
-Individual issue : [/{user_id}/{projects_id}/{issue_id}](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id}\\{projects_id}\\{issue_id})
+Individual issue : [Project Issue](Project-Issue)
 
-List the Issue's comments: [/{user_id}/{projects_id}/{issue_id}/comments](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki//\\{user_id}\\{projects_id}\\{issue_id}\comments)
+List the Issue's comments: [Issue Comments](Issue-Comments)
 
 ---
 ### Get list of Project issues
