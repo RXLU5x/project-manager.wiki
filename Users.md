@@ -2,11 +2,11 @@
 
 /users represents the User List, this is all users on the platform. Operations regarding the users as a all, including adding a new user are done from this base path.
 
-Related:
+**Related:**
 
-List of all projects: [/users/projects](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\users\projects)
+List of all projects: [Projects](Projects)
 
-Individual user: [/{user_id}](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\{user_id})
+Individual user information: [User](User)
 
 ---
 ### Get list of Users
