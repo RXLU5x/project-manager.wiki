@@ -15,7 +15,7 @@ The base part of the URI path for the API is "/api".
 Please consider the below navigation model as a high level overview of the Web API, describing the relationships of the different paths. Straight lines describe an additions to the path ("/api/users" => "/api/projects"), while dotted lines describe a substitution of the corresponding path section ("/api/users" => "/api/0" ).
 
 
-<img src="https://raw.githubusercontent.com/DABarreiro/DAW-1920v-LI61D-G08/master/wiki/Navigation%20Model/Navigation_Model.png?token=AHCKELD65XZHY2GJJ6ZMUZS6VXBDS" alt="image" width="400"/>
+<img src="https://raw.githubusercontent.com/RXLU5x/DAW-1920v-LI61D-G08/master/wiki/Navigation%20Model/Navigation_Model.png?token=AHCKELD65XZHY2GJJ6ZMUZS6VXBDS" alt="image" width="400"/>
 
 
 ## Authorization and Authentication
