@@ -1,12 +1,12 @@
-[home](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/Web-API-Documentation/)
+# Project List
 
-/users/projects represents the Project List of all users on the platform. 
+Represents the Project List of all users on the platform. No operations are avaliable. 
 
-Related:
+**Related:**
 
-List of projects for a indiviaul user: [/{user_id}/projects](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\{user_id}\projects)
+List of projects for a indiviaul user: [User Projects](User-Projects)
 
-Individual Project: [/{user_id}/{project_id}](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\{user_id}\{project_id})
+Individual Project: [Project](Project)
 
 ## Get list of Projects
 - **Request:**
