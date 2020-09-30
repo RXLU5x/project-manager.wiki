@@ -1,1 +1,3 @@
-![](https://github.com/RXLU5x/project-manager/blob/master/server/wiki/Navigation%20Model/Navigation_Model.png?raw=true)
+# Entity Relationship Model
+
+![](https://github.com/RXLU5x/project-manager/blob/master/server/wiki/Database/Database%20Model.png?raw=true)
