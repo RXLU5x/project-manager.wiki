@@ -1,6 +1,6 @@
 # Project List
 
-Represents the Project List of all users on the platform. No operations are avaliable. 
+Represents the Project List of all users on the platform. No further operations are avaliable. 
 
 **Related:**
 
