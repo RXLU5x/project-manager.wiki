@@ -1,6 +1,4 @@
-[home](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/Web-API-Documentation/)
-
-/{user_id}/{project_id}/issues represents the issues list of an individual project. Operations regarding the issues as an whole are done from this base path.
+Represents the issues list of an individual project. Operations regarding the issues as an whole and creation are allowed.
 
 Related:
 
