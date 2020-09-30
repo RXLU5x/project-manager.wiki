@@ -1,10 +1,10 @@
-[home](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/Web-API-Documentation/)
+# User
 
-/{user_id} represents an individual User. Operations regarding the user are done from this base path.
+Represents an individual User. Operations such as, modifying the user's details and it's deletion are allowed.
 
-Related:
+**Related:**
 
-List the User's projects: [/{user_id}/projects](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\{user_id}\projects)
+List the User's projects: [User Projects](User-Projects)
 
 ---
 ### Get User details
