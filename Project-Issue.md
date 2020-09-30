@@ -1,11 +1,10 @@
-[home](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/Web-API-Documentation/)
+# Project issue
 
-/{user_id}/{project_id} represents an project. Operations regarding the project are done from this base path.
+Represents a project. Operations regarding the project such as information modification and deletion are allowed.
 
-Related:
+**Related:**
 
-List the Project's comments: [/{user_id}/{project_id}/issues](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id}\\{project_id}\\{issue_id}\comments)
-
+List the Issue comments: [Issue Comments](Issue-Comments)
 
 ---
 ### Get project issue
