@@ -89,34 +89,34 @@ Additional errors may be returned by the Spring MVC if the internal Application 
 The following pages describe each API endpoint and its methods. Follow the links for the details.
 
 #### / (Home)
-Representing the API in general, uses a JSON Home Object: [/](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki)
+Representing the API in general, uses a JSON Home Object: [Home](Home)
 
 #### /users
-Representing the User List in general: [/users](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\users)
+Representing the User List in general: [Users](Users)
 
 #### /users/projects
-Representing the Project List in general: [/users/projects](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\users\projects)
+Representing the Project List in general: [Projects](Projects)
 
 #### /{user_id}
-Representing an individual user: [/{user_id}](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id})
+Representing an individual user: [User](User)
 
 #### /{user_id}/projects
-Representing the User's Project List: [/{user_id}/projects](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id}\projects)
+Representing the User's Project List: [User Projects](User Projects)
 
 #### /{user_id}/{project_id}
-Representing an individual project: [/{user_id}/{project_id}](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id}\\{project_id})
+Representing an individual project: [User Project](User Project)
 
 #### /{user_id}/{project_id}/issues
-Representing the Project's Issue List: [/{user_id}/{project_id}/issues](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id}\\{project_id}\issues)
+Representing the Project's Issue List: [Project Issues](Project Issues)
 
 #### /{user_id}/{project_id}/{issue_id}
-Representing an individual Issue: [/{user_id}/{project_id}/{issue_id}](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id}\\{project_id}\\{issue_id})
+Representing an individual Issue: [Project Issue](Project Issue)
 
 #### /{user_id}/{project_id}/{issue_id}/comments
-Representing the Issue's comment list: [/{user_id}/{project_id}/{issue_id}/comments](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id}\\{project_id}\\{issue_id}\comments)
+Representing the Issue's comment list: [Issue Comments](Issue Comments)
 
 #### /{user_id}/{project_id}/{issue_id}/{comment_id}
-Representing the Issue's comment list: [/{user_id}/{project_id}/{issue_id}/{comment_id}](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/\\{user_id}\\{project_id}\\{issue_id}\\{comment_id})
+Representing an individual comment: [Issue Comment](Issue Comment)
 
 ## References
 
