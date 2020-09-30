@@ -88,7 +88,7 @@ Additional errors may be returned by the Spring MVC if the internal Application 
 ## API Endpoints
 The following pages describe each API endpoint and its methods. Follow the links for the details.
 
-#### / (Home)
+#### /
 Representing the API in general, uses a JSON Home Object: [Home](Home)
 
 #### /users
@@ -101,22 +101,22 @@ Representing the Project List in general: [Projects](Projects)
 Representing an individual user: [User](User)
 
 #### /{user_id}/projects
-Representing the User's Project List: [User Projects](User Projects)
+Representing the User's Project List: [User Projects](User-Projects)
 
 #### /{user_id}/{project_id}
-Representing an individual project: [User Project](User Project)
+Representing an individual project: [User Project](User-Project)
 
 #### /{user_id}/{project_id}/issues
-Representing the Project's Issue List: [Project Issues](Project Issues)
+Representing the Project's Issue List: [Project Issues](Project-Issues)
 
 #### /{user_id}/{project_id}/{issue_id}
-Representing an individual Issue: [Project Issue](Project Issue)
+Representing an individual Issue: [Project Issue](Project-Issue)
 
 #### /{user_id}/{project_id}/{issue_id}/comments
-Representing the Issue's comment list: [Issue Comments](Issue Comments)
+Representing the Issue's comment list: [Issue Comments](Issue-Comments)
 
 #### /{user_id}/{project_id}/{issue_id}/{comment_id}
-Representing an individual comment: [Issue Comment](Issue Comment)
+Representing an individual comment: [Issue Comment](Issue-Comment)
 
 ## References
 
