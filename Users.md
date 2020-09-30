@@ -1,6 +1,6 @@
-[home](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/Web-API-Documentation/)
+# Users
 
-/users represents the User List, this is all users on the platform. Operations regarding the users as a all, including adding a new user are done from this base path.
+Represents the User List, all users on the platform. Operations regarding the users as a whole, including adding a new user.
 
 **Related:**
 
