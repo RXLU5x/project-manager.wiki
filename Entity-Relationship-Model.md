@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/DABarreiro/DAW-1920v-LI61D-G08/master/wiki/Database/Database%20Model.png?token=AHCKELAGT7QU3Y3DUS337K26V3NGO)
