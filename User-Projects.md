@@ -2,7 +2,7 @@
 
 Represents the project list of an individual User. Operations regarding the projects of the user as an whole as well as, addition are allowed.
 
-Related:
+**Related:**
 
 Individual user project: [User Project](User-Project)
 
