@@ -1,6 +1,4 @@
-[home](https://github.com/DABarreiro/DAW-1920v-LI61D-G08/wiki/Web-API-Documentation/)
-
-/{user_id}/{project_id}/{issue_id}/{comment_id} represents a comment. Operations regarding the comment are done from this base path.
+Represents a comment. The available operations regarding a comment are it's information modification and deletion.
 
 ---
 ### Get the individual comment
